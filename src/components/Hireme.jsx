@@ -34,7 +34,7 @@ const Hireme = () => {
             <p className="leading-7">{Hireme.para}</p>
             <br />
             <a
-              href="https://drive.google.com/file/d/1qEFMy99690Zxlpn4B_JkL7RFGSoHLNpW/view?usp=sharing"
+              href="https://drive.google.com/file/d/1ZT41IDqD-U7Kv7PaQXOZzsxIf2WAhib0/view?usp=drive_link"
               target="_blank"
               rel="noreferrer"
               className="btn bg-dark_primary text-white"
